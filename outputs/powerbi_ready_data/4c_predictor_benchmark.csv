@@ -1,0 +1,6 @@
+predictor,rf_importance,nz_value,saei_peer_avg,gap_vs_avg,best_peer_value,best_peer_country
+kof_globalisation,0.443,74.945,83.267,8.322,88.688,Switzerland
+tertiary_enrollment_pct,0.152,76.381,82.565,6.184,108.13,Finland
+government_effectiveness,0.087,1.727,1.844,0.117,2.262,Singapore
+labor_force_total,0.077,3034955.0,3709305.0,674350.0,5095827.0,Switzerland
+population_total,0.059,5200000.0,6916311.833,1716311.833,9849000.0,Israel

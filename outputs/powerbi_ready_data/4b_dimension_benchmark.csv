@@ -1,0 +1,15 @@
+dimension,nz_score,saei_peer_avg,gap_vs_avg,best_peer_score,best_peer_country,gap_vs_best
+e_government_delivery,48.63,87.932,39.302,99.98,Denmark,51.35
+governance_principles,73.75,93.75,20.0,100.0,Denmark,26.25
+human_capital,57.24,73.417,16.177,85.17,Singapore,27.93
+compute_capacity,12.18,26.518,14.338,41.99,Singapore,29.81
+regulatory_compliance,70.0,83.14,13.14,89.14,Ireland,19.14
+ai_sector_maturity,32.49,44.823,12.333,51.77,Switzerland,19.28
+ai_technology_diffusion,63.88,71.847,7.967,86.51,Israel,22.63
+enabling_technical_infrastructure,71.42,77.467,6.047,86.39,Singapore,14.97
+safety_and_security,59.67,63.888,4.218,100.0,Denmark,40.33
+data_quality,88.12,92.013,3.893,95.2,Ireland,7.08
+societal_transition,68.93,72.725,3.795,90.67,Finland,21.74
+policy_vision,80.0,83.333,3.333,100.0,Denmark,20.0
+government_digital_policy,80.0,71.467,-8.533,93.92,Singapore,13.92
+policy_commitment,100.0,77.083,-22.917,100.0,Israel,0.0

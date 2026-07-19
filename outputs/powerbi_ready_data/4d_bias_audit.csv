@@ -1,0 +1,5 @@
+income_quartile,n_countries,mean_actual,mean_predicted,mean_residual,r2
+Q1_Low,45,29.725,30.012,-0.287,0.956
+Q2_LowerMid,44,38.495,38.077,0.418,0.969
+Q3_UpperMid,44,43.798,44.359,-0.561,0.97
+Q4_High,45,63.818,63.463,0.355,0.972

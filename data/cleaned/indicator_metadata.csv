@@ -1,0 +1,64 @@
+col,pillar,dimension,indicator
+ind_01,Policy Capacity,Policy vision,National AI Strategy
+ind_02,Policy Capacity,Policy vision,AI Advisory Council
+ind_03,Policy Capacity,Policy vision,Publication of strategy updates
+ind_04,Policy Capacity,Policy vision,Intention to partipate in international cooperation on AI R&D in strategy
+ind_05,Policy Capacity,Policy vision,Intention to participate in international cooperation on AI governance
+ind_06,Policy Capacity,Policy commitment,"Actions, outputs, outcomes and timeline included in strategy"
+ind_07,Policy Capacity,Policy commitment,Responsible agency for AI in strategy
+ind_08,Policy Capacity,Policy commitment,Budget allocation announced
+ind_09,Policy Capacity,Policy commitment,"Membership of, or signatory to, major global AI initiatives"
+ind_10,AI Infrastructure,Compute capacity,Public cloud providers with AI deployment capacity chips
+ind_11,AI Infrastructure,Compute capacity,Public cloud providers with AI training capacity chips
+ind_12,AI Infrastructure,Compute capacity,Publicly-owned supercomputers
+ind_13,AI Infrastructure,Compute capacity,Domestic data centre companies
+ind_14,AI Infrastructure,Enabling technical infrastructure,Technical cybersecurity capacity
+ind_15,AI Infrastructure,Enabling technical infrastructure,Energy Independence
+ind_16,AI Infrastructure,Enabling technical infrastructure,Electricity access
+ind_17,AI Infrastructure,Enabling technical infrastructure,Broadband speed
+ind_18,AI Infrastructure,Enabling technical infrastructure,4G coverage
+ind_19,AI Infrastructure,Enabling technical infrastructure,Secure Internet servers (per 1 million people)
+ind_20,AI Infrastructure,Data quality,% households access to internet
+ind_21,AI Infrastructure,Data quality,Open data portal
+ind_22,AI Infrastructure,Data quality,International trade in digitally-deliverable services
+ind_23,AI Infrastructure,Data quality,Socioeconomic divide in connectivity
+ind_24,AI Infrastructure,Data quality,Gender divide in connectivity
+ind_25,Governance,Governance principles,Ethics principles published
+ind_26,Governance,Governance principles,Data protection regulation
+ind_27,Governance,Governance principles,Algorithmic Transparency
+ind_28,Governance,Governance principles,Cybersecurity regulation
+ind_29,Governance,Regulatory compliance,Participation in ISO AI standards committee
+ind_30,Governance,Regulatory compliance,Use of regulatory sandboxes
+ind_31,Governance,Regulatory compliance,Data protection authority
+ind_32,Governance,Regulatory compliance,Consumer protections authority
+ind_33,Governance,Regulatory compliance,Competitions authorities
+ind_34,Public Sector Adoption,Government digital policy,AI in the public sector strategy document
+ind_35,Public Sector Adoption,Government digital policy,Government AI training programmes
+ind_36,Public Sector Adoption,Government digital policy,Use of service standards and evaluations
+ind_37,Public Sector Adoption,Government digital policy,Data governance policy for public administration
+ind_38,Public Sector Adoption,Government digital policy,Govtech support policy
+ind_39,Public Sector Adoption,e-Government delivery,Digitalisation of services
+ind_40,Public Sector Adoption,e-Government delivery,Digital public infrastructure
+ind_41,Public Sector Adoption,e-Government delivery,Government Interoperability Framework
+ind_42,Public Sector Adoption,e-Government delivery,E-procurement portal
+ind_43,Development & Diffusion,Human capital,AI strategy document includes commitment to providing formal technical AI training at higher education level
+ind_44,Development & Diffusion,Human capital,AI strategy document includes visa or immigration policies to attract AI talent
+ind_45,Development & Diffusion,Human capital,Graduates in STEM
+ind_46,Development & Diffusion,Human capital,Brain drain
+ind_47,Development & Diffusion,Human capital,Github activity
+ind_48,Development & Diffusion,AI sector maturity,Advanced AI companies
+ind_49,Development & Diffusion,AI sector maturity,AI unicorns
+ind_50,Development & Diffusion,AI sector maturity,VC availability
+ind_51,Development & Diffusion,AI sector maturity,Evidence of government (or PPP) AI startup funding programme
+ind_52,Development & Diffusion,AI sector maturity,Computer software spending
+ind_53,Development & Diffusion,AI technology diffusion,Adoption of AI among local businesses
+ind_54,Development & Diffusion,AI technology diffusion,Number of AI research papers
+ind_55,Development & Diffusion,AI technology diffusion,National Research Institute for AI
+ind_56,Development & Diffusion,AI technology diffusion,R&D spending
+ind_57,Resilience,Societal transition,Labour rights
+ind_58,Resilience,Societal transition,Digital skills
+ind_59,Resilience,Societal transition,Government Effectiveness
+ind_60,Resilience,Societal transition,"% Primary energy consumption from fossil fuels, nuclear and renewables"
+ind_61,Resilience,Safety and security,Commitment to monitoring systemic AI risks in strategy
+ind_62,Resilience,Safety and security,AI safety institute or AI security institute is set up
+ind_63,Resilience,Safety and security,Countries with cybersecurity agencies

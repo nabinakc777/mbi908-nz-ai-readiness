@@ -1,0 +1,475 @@
+country,iso3,year,median_age
+Burundi,BDI,2022,15.672
+Burundi,BDI,2023,15.902
+Comoros,COM,2022,20.102
+Comoros,COM,2023,20.331
+Djibouti,DJI,2022,24.085
+Djibouti,DJI,2023,24.389
+Eritrea,ERI,2022,18.405
+Eritrea,ERI,2023,18.651
+Ethiopia,ETH,2022,18.528
+Ethiopia,ETH,2023,18.733
+Kenya,KEN,2022,19.272
+Kenya,KEN,2023,19.526
+Madagascar,MDG,2022,18.718
+Madagascar,MDG,2023,18.877
+Malawi,MWI,2022,17.335
+Malawi,MWI,2023,17.58
+Mauritius,MUS,2022,36.513
+Mauritius,MUS,2023,36.933
+Mayotte,MYT,2022,16.698
+Mayotte,MYT,2023,16.786
+Mozambique,MOZ,2022,16.249
+Mozambique,MOZ,2023,16.323
+Réunion,REU,2022,37.065
+Réunion,REU,2023,37.43
+Rwanda,RWA,2022,19.22
+Rwanda,RWA,2023,19.44
+Seychelles,SYC,2022,33.388
+Seychelles,SYC,2023,33.653
+Somalia,SOM,2022,15.371
+Somalia,SOM,2023,15.447
+South Sudan,SSD,2022,17.59
+South Sudan,SSD,2023,17.97
+Uganda,UGA,2022,16.338
+Uganda,UGA,2023,16.514
+United Republic of Tanzania,TZA,2022,17.124
+United Republic of Tanzania,TZA,2023,17.24
+Zambia,ZMB,2022,17.288
+Zambia,ZMB,2023,17.49
+Zimbabwe,ZWE,2022,17.683
+Zimbabwe,ZWE,2023,17.808
+Angola,AGO,2022,16.39
+Angola,AGO,2023,16.452
+Cameroon,CMR,2022,17.623
+Cameroon,CMR,2023,17.752
+Central African Republic,CAF,2022,14.298
+Central African Republic,CAF,2023,14.32
+Chad,TCD,2022,15.102
+Chad,TCD,2023,15.401
+Congo,COG,2022,18.202
+Congo,COG,2023,18.308
+Democratic Republic of the Congo,COD,2022,15.766
+Democratic Republic of the Congo,COD,2023,15.768
+Equatorial Guinea,GNQ,2022,21.016
+Equatorial Guinea,GNQ,2023,20.979
+Gabon,GAB,2022,21.475
+Gabon,GAB,2023,21.503
+Sao Tome and Principe,STP,2022,18.869
+Sao Tome and Principe,STP,2023,19.052
+Algeria,DZA,2022,27.983
+Algeria,DZA,2023,28.189
+Egypt,EGY,2022,23.813
+Egypt,EGY,2023,24.028
+Libya,LBY,2022,26.917
+Libya,LBY,2023,27.196
+Morocco,MAR,2022,28.875
+Morocco,MAR,2023,29.194
+Sudan,SDN,2022,18.12
+Sudan,SDN,2023,18.276
+Tunisia,TUN,2022,31.744
+Tunisia,TUN,2023,32.127
+Western Sahara,ESH,2022,31.698
+Western Sahara,ESH,2023,32.037
+Botswana,BWA,2022,22.604
+Botswana,BWA,2023,22.882
+Eswatini,SWZ,2022,21.768
+Eswatini,SWZ,2023,21.995
+Lesotho,LSO,2022,21.264
+Lesotho,LSO,2023,21.427
+Namibia,NAM,2022,20.825
+Namibia,NAM,2023,20.957
+South Africa,ZAF,2022,27.919
+South Africa,ZAF,2023,28.213
+Benin,BEN,2022,17.646
+Benin,BEN,2023,17.772
+Burkina Faso,BFA,2022,17.041
+Burkina Faso,BFA,2023,17.254
+Cabo Verde,CPV,2022,27.322
+Cabo Verde,CPV,2023,27.87
+Côte d'Ivoire,CIV,2022,17.992
+Côte d'Ivoire,CIV,2023,18.097
+Gambia,GMB,2022,17.985
+Gambia,GMB,2023,18.17
+Ghana,GHA,2022,20.736
+Ghana,GHA,2023,20.931
+Guinea,GIN,2022,17.836
+Guinea,GIN,2023,17.984
+Guinea-Bissau,GNB,2022,18.733
+Guinea-Bissau,GNB,2023,18.943
+Liberia,LBR,2022,18.18
+Liberia,LBR,2023,18.358
+Mali,MLI,2022,15.349
+Mali,MLI,2023,15.466
+Mauritania,MRT,2022,16.992
+Mauritania,MRT,2023,17.119
+Niger,NER,2022,15.102
+Niger,NER,2023,15.25
+Nigeria,NGA,2022,17.567
+Nigeria,NGA,2023,17.754
+Saint Helena,SHN,2022,50.214
+Saint Helena,SHN,2023,50.45
+Senegal,SEN,2022,18.888
+Senegal,SEN,2023,19.129
+Sierra Leone,SLE,2022,19.04
+Sierra Leone,SLE,2023,19.27
+Togo,TGO,2022,18.7
+Togo,TGO,2023,18.818
+Kazakhstan,KAZ,2022,29.348
+Kazakhstan,KAZ,2023,29.464
+Kyrgyzstan,KGZ,2022,24.975
+Kyrgyzstan,KGZ,2023,25.127
+Tajikistan,TJK,2022,21.742
+Tajikistan,TJK,2023,21.925
+Turkmenistan,TKM,2022,25.931
+Turkmenistan,TKM,2023,26.232
+Uzbekistan,UZB,2022,26.836
+Uzbekistan,UZB,2023,26.914
+China,CHN,2022,38.534
+China,CHN,2023,39.066
+"China, Hong Kong SAR",HKG,2022,45.591
+"China, Hong Kong SAR",HKG,2023,46.155
+"China, Macao SAR",MAC,2022,37.831
+"China, Macao SAR",MAC,2023,38.31
+"China, Taiwan Province of China",TWN,2022,42.917
+"China, Taiwan Province of China",TWN,2023,43.538
+Dem. People's Republic of Korea,PRK,2022,35.805
+Dem. People's Republic of Korea,PRK,2023,36.048
+Japan,JPN,2022,48.548
+Japan,JPN,2023,48.958
+Mongolia,MNG,2022,26.617
+Mongolia,MNG,2023,26.752
+Republic of Korea,KOR,2022,43.944
+Republic of Korea,KOR,2023,44.486
+Afghanistan,AFG,2022,16.752
+Afghanistan,AFG,2023,16.94
+Bangladesh,BGD,2022,24.99
+Bangladesh,BGD,2023,25.325
+Bhutan,BTN,2022,28.81
+Bhutan,BTN,2023,29.388
+India,IND,2022,27.684
+India,IND,2023,28.06
+Iran (Islamic Republic of),IRN,2022,32.341
+Iran (Islamic Republic of),IRN,2023,32.866
+Maldives,MDV,2022,30.339
+Maldives,MDV,2023,31.124
+Nepal,NPL,2022,24.356
+Nepal,NPL,2023,24.679
+Pakistan,PAK,2022,20.148
+Pakistan,PAK,2023,20.287
+Sri Lanka,LKA,2022,32.561
+Sri Lanka,LKA,2023,32.812
+Brunei Darussalam,BRN,2022,31.276
+Brunei Darussalam,BRN,2023,31.76
+Cambodia,KHM,2022,25.596
+Cambodia,KHM,2023,25.844
+Indonesia,IDN,2022,29.561
+Indonesia,IDN,2023,29.831
+Lao People's Democratic Republic,LAO,2022,23.972
+Lao People's Democratic Republic,LAO,2023,24.284
+Malaysia,MYS,2022,29.573
+Malaysia,MYS,2023,30.058
+Myanmar,MMR,2022,29.251
+Myanmar,MMR,2023,29.534
+Philippines,PHL,2022,24.866
+Philippines,PHL,2023,25.287
+Singapore,SGP,2022,34.878
+Singapore,SGP,2023,35.102
+Thailand,THA,2022,39.194
+Thailand,THA,2023,39.658
+Timor-Leste,TLS,2022,20.64
+Timor-Leste,TLS,2023,20.969
+Viet Nam,VNM,2022,31.938
+Viet Nam,VNM,2023,32.429
+Armenia,ARM,2022,35.815
+Armenia,ARM,2023,35.832
+Azerbaijan,AZE,2022,32.062
+Azerbaijan,AZE,2023,32.596
+Bahrain,BHR,2022,31.683
+Bahrain,BHR,2023,32.876
+Cyprus,CYP,2022,37.339
+Cyprus,CYP,2023,37.756
+Georgia,GEO,2022,36.634
+Georgia,GEO,2023,36.796
+Iraq,IRQ,2022,20.093
+Iraq,IRQ,2023,20.345
+Israel,ISR,2022,29.086
+Israel,ISR,2023,29.15
+Jordan,JOR,2022,23.943
+Jordan,JOR,2023,24.279
+Kuwait,KWT,2022,33.463
+Kuwait,KWT,2023,34.499
+Lebanon,LBN,2022,28.106
+Lebanon,LBN,2023,28.323
+Oman,OMN,2022,28.973
+Oman,OMN,2023,29.268
+Qatar,QAT,2022,32.458
+Qatar,QAT,2023,33.189
+Saudi Arabia,SAU,2022,28.731
+Saudi Arabia,SAU,2023,29.247
+State of Palestine,PSE,2022,19.605
+State of Palestine,PSE,2023,19.763
+Syrian Arab Republic,SYR,2022,21.588
+Syrian Arab Republic,SYR,2023,22.249
+Türkiye,TUR,2022,32.072
+Türkiye,TUR,2023,32.52
+United Arab Emirates,ARE,2022,30.903
+United Arab Emirates,ARE,2023,31.232
+Yemen,YEM,2022,18.118
+Yemen,YEM,2023,18.184
+Belarus,BLR,2022,40.192
+Belarus,BLR,2023,40.535
+Bulgaria,BGR,2022,44.154
+Bulgaria,BGR,2023,44.314
+Czechia,CZE,2022,42.645
+Czechia,CZE,2023,42.716
+Hungary,HUN,2022,42.993
+Hungary,HUN,2023,43.317
+Poland,POL,2022,40.864
+Poland,POL,2023,41.31
+Republic of Moldova,MDA,2022,37.478
+Republic of Moldova,MDA,2023,37.754
+Romania,ROU,2022,42.391
+Romania,ROU,2023,42.621
+Russian Federation,RUS,2022,39.071
+Russian Federation,RUS,2023,39.454
+Slovakia,SVK,2022,40.904
+Slovakia,SVK,2023,41.302
+Ukraine,UKR,2022,41.451
+Ukraine,UKR,2023,41.984
+Denmark,DNK,2022,41.216
+Denmark,DNK,2023,41.249
+Estonia,EST,2022,41.625
+Estonia,EST,2023,41.89
+Faroe Islands,FRO,2022,37.538
+Faroe Islands,FRO,2023,37.258
+Finland,FIN,2022,42.526
+Finland,FIN,2023,42.789
+Guernsey,GGY,2022,43.88
+Guernsey,GGY,2023,43.978
+Iceland,ISL,2022,35.747
+Iceland,ISL,2023,35.808
+Ireland,IRL,2022,37.997
+Ireland,IRL,2023,38.416
+Isle of Man,IMN,2022,45.476
+Isle of Man,IMN,2023,45.676
+Jersey,JEY,2022,42.867
+Jersey,JEY,2023,43.101
+Latvia,LVA,2022,42.946
+Latvia,LVA,2023,43.078
+Lithuania,LTU,2022,42.633
+Lithuania,LTU,2023,42.119
+Norway,NOR,2022,39.436
+Norway,NOR,2023,39.54
+Sweden,SWE,2022,39.728
+Sweden,SWE,2023,39.913
+United Kingdom,GBR,2022,39.504
+United Kingdom,GBR,2023,39.782
+Albania,ALB,2022,35.943
+Albania,ALB,2023,36.277
+Andorra,AND,2022,42.832
+Andorra,AND,2023,43.162
+Bosnia and Herzegovina,BIH,2022,44.559
+Bosnia and Herzegovina,BIH,2023,44.915
+Croatia,HRV,2022,44.611
+Croatia,HRV,2023,44.761
+Gibraltar,GIB,2022,38.948
+Gibraltar,GIB,2023,38.882
+Greece,GRC,2022,45.391
+Greece,GRC,2023,45.747
+Holy See,VAT,2022,59.875
+Holy See,VAT,2023,59.625
+Italy,ITA,2022,47.116
+Italy,ITA,2023,47.461
+Kosovo (under UNSC res. 1244),XKX,2022,30.808
+Kosovo (under UNSC res. 1244),XKX,2023,31.43
+Malta,MLT,2022,39.746
+Malta,MLT,2023,40.281
+Montenegro,MNE,2022,39.08
+Montenegro,MNE,2023,39.291
+North Macedonia,MKD,2022,39.91
+North Macedonia,MKD,2023,40.26
+Portugal,PRT,2022,45.806
+Portugal,PRT,2023,46.2
+San Marino,SMR,2022,46.782
+San Marino,SMR,2023,47.393
+Serbia,SRB,2022,43.675
+Serbia,SRB,2023,43.872
+Slovenia,SVN,2022,43.497
+Slovenia,SVN,2023,43.894
+Spain,ESP,2022,44.392
+Spain,ESP,2023,44.903
+Austria,AUT,2022,42.832
+Austria,AUT,2023,43.086
+Belgium,BEL,2022,41.151
+Belgium,BEL,2023,41.44
+France,FRA,2022,41.567
+France,FRA,2023,41.817
+Germany,DEU,2022,45.024
+Germany,DEU,2023,45.147
+Liechtenstein,LIE,2022,44.014
+Liechtenstein,LIE,2023,44.199
+Luxembourg,LUX,2022,38.676
+Luxembourg,LUX,2023,38.892
+Monaco,MCO,2022,54.975
+Monaco,MCO,2023,54.356
+Netherlands,NLD,2022,41.463
+Netherlands,NLD,2023,41.396
+Switzerland,CHE,2022,41.961
+Switzerland,CHE,2023,42.331
+Anguilla,AIA,2022,37.773
+Anguilla,AIA,2023,38.013
+Antigua and Barbuda,ATG,2022,35.072
+Antigua and Barbuda,ATG,2023,35.486
+Aruba,ABW,2022,40.767
+Aruba,ABW,2023,41.02
+Bahamas,BHS,2022,34.234
+Bahamas,BHS,2023,34.597
+Barbados,BRB,2022,38.652
+Barbados,BRB,2023,38.905
+"Bonaire, Sint Eustatius and Saba",BES,2022,39.773
+"Bonaire, Sint Eustatius and Saba",BES,2023,39.665
+British Virgin Islands,VGB,2022,37.12
+British Virgin Islands,VGB,2023,37.546
+Cayman Islands,CYM,2022,37.499
+Cayman Islands,CYM,2023,37.875
+Cuba,CUB,2022,41.505
+Cuba,CUB,2023,41.709
+Curaçao,CUW,2022,37.954
+Curaçao,CUW,2023,38.231
+Dominica,DMA,2022,35.295
+Dominica,DMA,2023,35.618
+Dominican Republic,DOM,2022,27.317
+Dominican Republic,DOM,2023,27.653
+Grenada,GRD,2022,32.886
+Grenada,GRD,2023,33.385
+Guadeloupe,GLP,2022,45.863
+Guadeloupe,GLP,2023,46.574
+Haiti,HTI,2022,23.25
+Haiti,HTI,2023,23.511
+Jamaica,JAM,2022,31.153
+Jamaica,JAM,2023,31.673
+Martinique,MTQ,2022,48.239
+Martinique,MTQ,2023,48.788
+Montserrat,MSR,2022,41.385
+Montserrat,MSR,2023,41.546
+Puerto Rico,PRI,2022,45.197
+Puerto Rico,PRI,2023,45.306
+Saint Barthélemy,BLM,2022,38.707
+Saint Barthélemy,BLM,2023,38.81
+Saint Kitts and Nevis,KNA,2022,34.971
+Saint Kitts and Nevis,KNA,2023,35.349
+Saint Lucia,LCA,2022,33.316
+Saint Lucia,LCA,2023,33.745
+Saint Martin (French part),MAF,2022,38.4
+Saint Martin (French part),MAF,2023,39.363
+Saint Vincent and the Grenadines,VCT,2022,33.633
+Saint Vincent and the Grenadines,VCT,2023,33.897
+Sint Maarten (Dutch part),SXM,2022,41.48
+Sint Maarten (Dutch part),SXM,2023,41.587
+Trinidad and Tobago,TTO,2022,36.226
+Trinidad and Tobago,TTO,2023,36.718
+Turks and Caicos Islands,TCA,2022,37.866
+Turks and Caicos Islands,TCA,2023,38.298
+United States Virgin Islands,VIR,2022,44.571
+United States Virgin Islands,VIR,2023,44.667
+Belize,BLZ,2022,25.521
+Belize,BLZ,2023,25.946
+Costa Rica,CRI,2022,33.536
+Costa Rica,CRI,2023,34.07
+El Salvador,SLV,2022,26.51
+El Salvador,SLV,2023,26.956
+Guatemala,GTM,2022,22.244
+Guatemala,GTM,2023,22.63
+Honduras,HND,2022,23.206
+Honduras,HND,2023,23.546
+Mexico,MEX,2022,28.528
+Mexico,MEX,2023,28.886
+Nicaragua,NIC,2022,24.912
+Nicaragua,NIC,2023,25.267
+Panama,PAN,2022,29.273
+Panama,PAN,2023,29.603
+Argentina,ARG,2022,31.739
+Argentina,ARG,2023,32.122
+Bolivia (Plurinational State of),BOL,2022,24.392
+Bolivia (Plurinational State of),BOL,2023,24.664
+Brazil,BRA,2022,33.506
+Brazil,BRA,2023,33.942
+Chile,CHL,2022,35.526
+Chile,CHL,2023,35.969
+Colombia,COL,2022,31.181
+Colombia,COL,2023,31.606
+Ecuador,ECU,2022,27.975
+Ecuador,ECU,2023,28.406
+Falkland Islands (Malvinas),FLK,2022,40.935
+Falkland Islands (Malvinas),FLK,2023,41.535
+French Guiana,GUF,2022,25.235
+French Guiana,GUF,2023,25.221
+Guyana,GUY,2022,25.304
+Guyana,GUY,2023,25.607
+Paraguay,PRY,2022,26.045
+Paraguay,PRY,2023,26.341
+Peru,PER,2022,29.096
+Peru,PER,2023,29.451
+Suriname,SUR,2022,27.865
+Suriname,SUR,2023,28.1
+Uruguay,URY,2022,35.496
+Uruguay,URY,2023,35.779
+Venezuela (Bolivarian Republic of),VEN,2022,28.81
+Venezuela (Bolivarian Republic of),VEN,2023,29.025
+Bermuda,BMU,2022,44.703
+Bermuda,BMU,2023,45.14
+Canada,CAN,2022,40.253
+Canada,CAN,2023,40.343
+Greenland,GRL,2022,33.924
+Greenland,GRL,2023,34.229
+Saint Pierre and Miquelon,SPM,2022,45.989
+Saint Pierre and Miquelon,SPM,2023,46.403
+United States of America,USA,2022,37.72
+United States of America,USA,2023,38.023
+Australia,AUS,2022,37.512
+Australia,AUS,2023,37.751
+New Zealand,NZL,2022,37.068
+New Zealand,NZL,2023,37.28
+Fiji,FJI,2022,27.475
+Fiji,FJI,2023,27.666
+New Caledonia,NCL,2022,33.589
+New Caledonia,NCL,2023,33.891
+Papua New Guinea,PNG,2022,22.127
+Papua New Guinea,PNG,2023,22.344
+Solomon Islands,SLB,2022,20.03
+Solomon Islands,SLB,2023,20.251
+Vanuatu,VUT,2022,20.121
+Vanuatu,VUT,2023,20.143
+Guam,GUM,2022,30.98
+Guam,GUM,2023,31.12
+Kiribati,KIR,2022,22.529
+Kiribati,KIR,2023,22.686
+Marshall Islands,MHL,2022,20.965
+Marshall Islands,MHL,2023,20.699
+Micronesia (Fed. States of),FSM,2022,22.608
+Micronesia (Fed. States of),FSM,2023,22.85
+Nauru,NRU,2022,20.573
+Nauru,NRU,2023,20.434
+Northern Mariana Islands,MNP,2022,35.179
+Northern Mariana Islands,MNP,2023,36.136
+Palau,PLW,2022,37.484
+Palau,PLW,2023,37.843
+American Samoa,ASM,2022,27.927
+American Samoa,ASM,2023,28.435
+Cook Islands,COK,2022,34.109
+Cook Islands,COK,2023,35.075
+French Polynesia,PYF,2022,34.16
+French Polynesia,PYF,2023,34.791
+Niue,NIU,2022,36.721
+Niue,NIU,2023,36.555
+Samoa,WSM,2022,20.091
+Samoa,WSM,2023,19.904
+Tokelau,TKL,2022,26.555
+Tokelau,TKL,2023,26.65
+Tonga,TON,2022,20.726
+Tonga,TON,2023,20.695
+Tuvalu,TUV,2022,24.256
+Tuvalu,TUV,2023,24.286
+Wallis and Futuna Islands,WLF,2022,36.599
+Wallis and Futuna Islands,WLF,2023,37.166
